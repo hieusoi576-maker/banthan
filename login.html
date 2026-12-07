@@ -3,29 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đăng nhập - Nguyễn Quốc Khánh</title>
+    <title>Đăng nhập Portfolio - Nguyễn Quốc Hiếu</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="kh-login-page">
-    <div class="kh-login-box">
-        <h1>Xin chào!</h1>
-        <p class="kh-login-sub">Đăng nhập để xem trang giới thiệu của Nguyễn Quốc Khánh</p>
-        <div id="login-msg" class="kh-error-msg"></div>
-        <form onsubmit="xuLyDangNhap(event)">
-            <div class="kh-form-group">
-                <label for="username">Tài khoản</label>
-                <input type="text" id="username" placeholder="Nhập tài khoản..." value="" required>
-            </div>
-            <div class="kh-form-group">
-                <label for="password">Mật khẩu</label>
-                <input type="password" id="password" placeholder="Nhập mật khẩu..." value="" required>
-            </div>
-            <button type="submit" class="kh-btn-submit">Đăng nhập</button>
-        </form>
-        <div class="kh-demo-hint">
-     
+<body>
+    <div class="login-bg">
+        <div class="login-box">
+            <span class="login-top-tag">ĐẠI HỌC HẢI PHÒNG • KHOA CNTT</span>
+            <h1>Chào mừng bạn!</h1>
+            <p class="desc">Đăng nhập để khám phá không gian cá nhân của <strong>Nguyễn Quốc Hiếu</strong>.</p>
+            <div id="login-msg" class="err-banner"></div>
+            <form onsubmit="xuLyDangNhap(event)">
+                <div class="form-field">
+                    <label for="inp-user">Tên tài khoản</label>
+                    <input type="text" id="inp-user" value="" required>
+                </div>
+                <div class="form-field">
+                    <label for="inp-pass">Mật khẩu </label>
+                    <div class="pass-wrap">
+                        <input type="password" id="inp-pass" value="" required>
+                        <button type="button" id="btn-toggle-pass" class="toggle-pass-btn" onclick="anHienMatKhau()">Hiện</button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit-login">Mở trang giới thiệu</button>
+            </form>
+        
         </div>
     </div>
-    <script src="auth.js"></script>
+    <script src="login.js"></script>
 </body>
 </html>
